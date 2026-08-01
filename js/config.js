@@ -12,17 +12,17 @@ const CONFIG = {
   // ---------- NAMA & UCAPAN ----------
   HER_NAME: "Rizka Nurhidayah",
   HER_NICKNAME: "Rizka",          // dipakai di teks-teks singkat
-  FROM_NAME: "Abang",             // ganti kalau panggilanmu beda
+  FROM_NAME: "Diriku yang Dirimu sayangi",             // ganti kalau panggilanmu beda
 
   HERO_TITLE: "Selamat Ulang Tahun,",
-  HERO_SUBTITLE: "Semoga setiap detik hari ini semanis senyum sayang.",
+  HERO_SUBTITLE: "Semoga setiap detik hari ini semanis senyum sayang abang.",
 
   LOVE_LETTER: [
     "Rizka sayang,",
-    "Di hari kelahiran sayang ini, abang cuma mau sayang tahu satu hal: abang bersyukur banget sayang ada dan jadi bagian dari hidup abang.",
-    "Makasih ya udah jadi tempat pulang paling nyaman, jadi alasan abang semangat jalanin hari, dan bikin abang pengen selalu jadi versi terbaik buat sayang.",
-    "Semoga di umur baru ini, semua yang sayang harapkan pelan-pelan jadi kenyataan. Abang janji bakal selalu ada di samping sayang, ikut bahagia di setiap langkah kecil maupun besar.",
-    "Selamat ulang tahun, sayang. Abang sayang banget sama sayang, hari ini dan selamanya."
+    "Di hari kelahiran sayang nii, abang cuma mau sayang tahu satu hal: abang bersyukur kali ni haa sayang ada dan jadi bagian dari hidup abang.",
+    "Makasih yo udah jadi tempat pulang paling nyaman, jadi alasan bang semangat jalanin hari, dan bikin abang mau sangat jadi versi terbaik buat sayang.",
+    "Semoga di umur baru koh, semua yang sayang harapkan apapun itu jadi kenyataan. Bang janji bakal selalu ada di samping sayang eh sekarang di HP, ikut bahagia di setiap langkah kecil maupun besar.",
+    "Selamat ulang tahun, sayang. Bang sayang banget sama sayang nya, hari ini dan selamanya."
   ],
 
   // ---------- GALERI FOTO (3 foto) ----------
@@ -48,8 +48,8 @@ const CONFIG = {
   // 2. Isi nominal & jumlah penerima (bisa 1 orang saja), buat link-nya
   // 3. Copy link yang dihasilkan, tempel di DANA_KAGET_URL di bawah ini
   GIFT_ENABLED: true,
-  DANA_KAGET_URL: "",   // <-- tempel link DANA Kaget kamu di sini, contoh: "https://link.dana.id/kaget?..."
-  GIFT_MESSAGE: "Ada kejutan kecil buat sayang. Tinggal klik tombol di bawah ya 💌",
+  DANA_KAGET_URL: "https://link.dana.id/danakaget?c=ssh6jx37r&r=jNlgYS&orderId=20260801101214328715010300166084990613288",   // <-- tempel link DANA Kaget kamu di sini, contoh: "https://link.dana.id/kaget?..."
+  GIFT_MESSAGE: "Ada kejutan sikit buat sayang nya. Klik tombol di bawah yap 💌",
   GIFT_BUTTON_LABEL: "🎁 Klaim Hadiah di DANA",
 
   // Fallback: kalau DANA_KAGET_URL dikosongkan, yang tampil cuma teks ini (tanpa tombol link)
@@ -58,8 +58,7 @@ const CONFIG = {
   // (Opsional) kalau mau tampilkan QR e-wallet (misalnya QR statis DANA/OVO/GoPay kamu
   // supaya dia bisa scan untuk konfirmasi/ucapan balik), taruh gambar QR di
   // assets/photos/qr.png lalu ubah baris di bawah jadi true.
-  SHOW_QR: false,
-  QR_SRC: "assets/photos/qr.png",
+
 
   // ---------- MUSIK LATAR ----------
   // Taruh file mp3 instrumental (misalnya instrumental "Happy Birthday" atau lagu
