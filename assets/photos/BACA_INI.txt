@@ -1,0 +1,15 @@
+Taruh 3 foto terbaik kalian di folder ini dengan nama persis:
+
+  photo1.jpg
+  photo2.jpg
+  photo3.jpg
+
+Format .jpg atau .png sama-sama bisa (kalau .png, ubah juga nama file
+di js/config.js bagian PHOTOS supaya cocok, misal "photo1.png").
+
+Tips supaya website tetap cepat dibuka di HP:
+- Kompres dulu foto sebelum upload (misalnya lewat squoosh.app),
+  target ukuran per foto di bawah 500 KB.
+- Orientasi potret (vertikal) akan terlihat paling pas di layout ini.
+
+File .txt ini boleh dihapus setelah foto asli kamu masukkan.

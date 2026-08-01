@@ -1,0 +1,16 @@
+Taruh video romantis kalian (± 15 detik) di folder ini dengan nama persis:
+
+  video.mp4
+
+Format harus .mp4 (paling kompatibel untuk browser HP).
+Kalau video kalian format lain (.mov dari iPhone, dll), convert dulu ke .mp4,
+misalnya lewat situs cloudconvert.com atau aplikasi HandBrake.
+
+Tips:
+- Kompres videonya dulu supaya ringan saat dibuka di HP.
+  Target ukuran di bawah 8-10 MB kalau bisa (durasi 15 detik biasanya aman).
+- Orientasi portrait (vertikal, seperti Instagram Reels) paling pas untuk layout ini.
+- Video akan auto-play tanpa suara (browser mewajibkan ini). Rizka bisa tap
+  ikon speaker di pojok video untuk menyalakan suara.
+
+File .txt ini boleh dihapus setelah video asli kamu masukkan.

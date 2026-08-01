@@ -1,0 +1,17 @@
+Musik latar sudah diaktifkan (MUSIC_ENABLED: true di js/config.js).
+Tinggal taruh file lagu (.mp3) di folder ini dengan nama persis: song.mp3
+
+Untuk instrumental "Happy Birthday" atau lagu romantis, supaya aman dari
+hak cipta, coba cari di sumber-sumber bebas royalti berikut (gratis,
+tinggal download versi instrumental):
+
+- YouTube Audio Library (studio.youtube.com -> Audio Library, filter genre
+  "Cinematic"/"Classical", banyak instrumental piano romantis)
+- Pixabay Music (pixabay.com/music) — cari "happy birthday instrumental"
+  atau "romantic piano"
+- Free Music Archive (freemusicarchive.org)
+
+Setelah download, rename filenya jadi "song.mp3" dan taruh di folder ini.
+Kalau file tidak ditemukan, tombol musik otomatis tidak akan error, cuma
+diam saja (tidak bisa diputar) — jadi website tetap aman dibuka walau
+lagu belum ditaruh.
